@@ -1,4 +1,4 @@
-# Overview of Open Access Publications on Vespa velutina in Europe
+# Open Access Publications on Vespa velutina in Europe
 Last updated: 2025-06-09
 
 This wiki provides an overview of open access articles, primarily in English (with some in Dutch), concerning:
