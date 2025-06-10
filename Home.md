@@ -2,7 +2,7 @@
 Last updated: 2025-06-09
 
 
-## Information about the Azian hornet in the Netherlands 
+## Essential Information on the Asian Hornet 
 ### Informatie over de Aziatische hoornaar in Nederland
 - [Direct melden van een Aziatische hoornaar in Nederland](https://waarneming.nl/go/vespa-velutina/?)
 > Let op: melden zonder duidelijke foto van hoornaar of nest heeft geen zin!
