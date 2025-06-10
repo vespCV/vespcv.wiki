@@ -30,9 +30,8 @@ Last updated: 2025-06-09
 ## vespCV project overview
 - [Aim](https://github.com/vespCV/vespcv/wiki/aim): Empowering Beekeepers to Combat the Asian Hornet Threat
 - [The Problem](https://github.com/vespCV/vespcv/wiki/problem): The invasion in the Netherlands is real!
-- [Current solutions](https://github.com/vespCV/vespcv/wiki/current): The flaws of the 'selective' traps
+- [Current method](https://github.com/vespCV/vespcv/wiki/current): The flaws of the 'selective' traps
 - [The solution](https://github.com/vespCV/vespcv/wiki/solution): Automated detection system
-- [Target Users](https://github.com/vespCV/vespcv/wiki/target): Beekeepers, voluntairs, and researchers
 - [How it works](https://github.com/vespCV/vespcv/wiki/how-it-works): A breakdown of edge computer vision
 - [Go-to-Detect](https://github.com/vespCV/vespcv/wiki/go): Let's make the detection and control more invasive than the Asian hornet!
 
