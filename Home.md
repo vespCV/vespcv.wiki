@@ -18,10 +18,10 @@ Last updated: 2025-06-09
 
 ## Background information
 ### Scientific open access literature
-- [Invasion of *Vespa velutina* in Europe: Overview and Impact](https://github.com/vespCV/vespcv/wiki/invastion)
-- [Impact of *Vespa velutina* on European Ecosystems and Beekeeping](https://github.com/vespCV/vespcv/wiki/impact)
-- [Methods for Detecting *Vespa velutina* Queens, Workers and Nests](https://github.com/vespCV/vespcv/wiki/detect)
-- [Control Strategies for Managing *Vespa velutina* Population](https://github.com/vespCV/vespcv/wiki/control)
+- [Invasion of *Vespa velutina* in Europe](https://github.com/vespCV/vespcv/wiki/invastion): Overview and Impact
+- [Impact of *Vespa velutina*](https://github.com/vespCV/vespcv/wiki/impact): on European Ecosystems and Beekeeping
+- [Methods for Detecting *Vespa velutina*](https://github.com/vespCV/vespcv/wiki/detect): Queens, Workers and Nests
+- [Control Strategies](https://github.com/vespCV/vespcv/wiki/control): Managing *Vespa velutina* Population
 
 ## What to look for
 ![Aziatische hoornaar](https://www.nvwa.nl/binaries/medium/content/gallery/nvwa/content-afbeeldingen/dieren-dierlijke-producten/aziatische-hoornaar/aziatische-hoornaar-kenmerken.jpg)(c) Albert de Wilde
