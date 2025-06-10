@@ -2,7 +2,7 @@
 
 <img src="https://www.mdpi.com/biology/biology-10-00448/article_deploy/html/images/biology-10-00448-g001-550.jpg" alt="Selective Trap" width="400" height="auto">
 
-- Bait trapping is environmentally unsustainable and unsuitable for areas with established invasive populations.
+- Bait trapping also kills other insects and is unsuitable for areas with established invasive populations.
   
 - It kills worker hornets, preventing the use of transmitters to locate and eliminate their nests.
 
