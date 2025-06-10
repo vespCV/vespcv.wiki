@@ -11,7 +11,7 @@ Last updated: 2025-06-09
 
 
 ### Informatie over de Aziatische hoornaar in België
-- [Direct melden van een Aziatische hoorneer België](https://waarnemingen.be/go/vespa-velutina/?)
+- [Direct melden van een Aziatische hoornaar België](https://waarnemingen.be/go/vespa-velutina/?)
 > Let op: melden zonder duidelijke foto van hoornaar of nest heeft geen zin!
 - [Vespa-Watch](https://www.vespawatch.be/) is het Vlaams informatiepunt met betrekking tot de Aziatische hoornaar
 
