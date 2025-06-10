@@ -34,7 +34,6 @@ Last updated: 2025-06-09
 - [The solution](https://github.com/vespCV/vespcv/wiki/solution): Automated detection system
 - [Target Users](https://github.com/vespCV/vespcv/wiki/target): Beekeepers, voluntairs, and researchers
 - [How it works](https://github.com/vespCV/vespcv/wiki/how-it-works): A breakdown of edge computer vision
-- [Proof of Concept](https://github.com/vespCV/vespcv/wiki/poc): One flew over the nesting box
 - [Go-to-Detect](https://github.com/vespCV/vespcv/wiki/go): Let's make the detection and control more invasive than the Asian hornet!
 
 
