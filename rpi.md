@@ -1,0 +1,3 @@
+- [Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/): Official documentation for Raspberry Pi.
+- [Arducam documentation](https://docs.arducam.com/Raspberry-Pi-Camera/Pivariety-Camera/Quick-Start-Guide/): This guide provides detailed instructions on setting up and using the Arducam camera with the Raspberry Pi, including installation steps, configuration options, and troubleshooting tips.
+- [Raspberry Camera Module 3 documentation](https://www.raspberrypi.com/documentation/accessories/camera.html): This official documentation covers the features, setup, and usage of the Raspberry Camera Module 3.
