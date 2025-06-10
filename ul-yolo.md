@@ -1,0 +1,3 @@
+- [YOLOv11 Documentation](https://docs.ultralytics.com/): Documentation for the YOLOv11 model.
+- [OpenCV Documentation](https://docs.opencv.org/): Documentation for OpenCV, the library used for image processing.
+- [Python Documentation](https://docs.python.org/3/): Official Python documentation for reference on Python programming.
