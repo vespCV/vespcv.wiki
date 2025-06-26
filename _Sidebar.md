@@ -1,6 +1,6 @@
 # [Vespa Computer Vision (vespCV)](https://github.com/vespCV/vespcv/wiki)
 ## Websites and Literature
-- [Invastion](https://github.com/vespCV/vespcv/wiki/invastion)
+- [Invasion](https://github.com/vespCV/vespcv/wiki/invastion)
 - [Impact](https://github.com/vespCV/vespcv/wiki/impact)
 - [Detection](https://github.com/vespCV/vespcv/wiki/detect)
 - [Control](https://github.com/vespCV/vespcv/wiki/control)
