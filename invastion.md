@@ -21,7 +21,7 @@
 
    J Hillaert, G Burbui, S Devisscher, E Gelaude - 2023
 
-## France, Spain, Portugal, Italy
+## France, Spain, Portugal, Italy, Slovakia
 
 1. [Invasion dynamics of Asian hornet, Vespa velutina (Hymenoptera: Vespidae): a case study of a commune in south-west France](https://link.springer.com/article/10.1007/s13355-016-0470-z)
    
@@ -48,6 +48,10 @@
    
     D Sauvard, V Imbault, É Darrouzet - PloS one - 2018  
    - _V. velutina_ colony foraging radius is at least 700 m (half that in early summer); however, some workers are able to forage much farther.
+
+6. [Easternmost distribution of Asian hornet (Vespa velutina nigrithorax, du Buysson 1905) in Slovakia: urgent need for advanced detection and interregional monitoring](https://link.springer.com/article/10.1007/s42977-025-00262-6)
+
+    Balázs Kolics, Éva Kolics, Zoltán Ács - Biologia Futura - 2025
 
 ## Review
 
