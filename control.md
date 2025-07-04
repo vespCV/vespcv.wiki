@@ -66,6 +66,12 @@
 - Bycatch remained low at under 300g per year, minimizing impact on beneficial insects.
 - The initiative led to no reported hornet incidents in the municipality over the past two years.
 
+7. [Trapping is not effective for limiting damage by Vespa velutina in vineyards](https://scijournals.onlinelibrary.wiley.com/doi/10.1002/ps.70031)
+
+    Yaiza R. Lueje, Amalia Jácome, Jaime Fagúndez
+- The multifactorial nature of V. velutina damage in vineyards, and the high proportion and diversity of by-catch in traps make trap use unadvisable based on the present state of knowledge.
+- More sustainable and effective methods of vineyard management and crop protection should be tested to guarantee the future of this productive sector in highly invaded areas.
+
 #### Bait substances
 
 1. [Olfactory Attraction of the Hornet _Vespa velutina_ to Honeybee Colony Odors and Pheromones](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0115943)
